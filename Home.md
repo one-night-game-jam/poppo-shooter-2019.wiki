@@ -1,5 +1,7 @@
 Welcome to the POPPO SHOOTER 2019 wiki!
 
+https://one-night-game-jam.github.io/poppo-shooter-2019/
+
 ## ルール
 
 English version below.
